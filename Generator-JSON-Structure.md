@@ -15,6 +15,7 @@ This page will explain the generator json structure. Properties that are marked 
   - `requires_correct_tool_for_drops`: if `true`, the block will only drop if it is mined with the correct tool (it is **not** recommended to have this value set to true)
   - `no_occlusion`: if true, while rendering, Minecraft will know that this block is not solid
   - `material`: the material of the block, this is only used for the map colours. (defaults to `heavy_metal`; all the possible values can be seen [here](https://github.com/Matyrobbrt/UltimateResourceGenerators/blob/main/src/main/java/com/matyrobbrt/urg/registries/URGRegistries.java))
+  - `light_level`: the light level emitted by the block
 * `keep_inventory`: controls if the generator will keep its contents in the BlockItem when broken. (defaults to true)
 * `block_item`: this object represents the properties of the generator __block item__, and contains the following sub-properties:
   - `stack_size`: the maximum stack size of the block item. (defaults to 64; cannot be bigger than 64)
