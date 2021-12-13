@@ -23,3 +23,8 @@ This page will explain the generator json structure. Properties that are marked 
   - `uses_default_renderer`: if true, the generator will render the produced item in the world (defaults to false)
   - `translation`: only if `uses_default_renderer` is true; an array of 2 doubles representing the position where the item will be rendered, relative to the block's right corner, in the north, at the first pixel. (defaults to `[ 0.5, 0.4, 0.5 ]`)
   - `scale`: only if `uses_default_renderer` is true; a float that is the scale of the rendered item. (defaults to 0.8)
+* `fe_info`: this object controls the usage of FE, and contains the following sub-properties:
+  - `uses_forge_energy`: if true, the generator will consume FE for generating items (defaults to false)
+  - `fe_used_per_tick`: only if `uses_forge_energy` is true; how much FE the generator will use per tick (defaults to 30)
+  - `fe_capacity`: only if `uses_forge_energy` is true; the energy buffer capacity of the generator (defaults to 10000)
+  - `fe_transfer_rate`: only if `uses_forge_energy` is true; the amount of FE the generator can accept per tick (defaults to 130)
