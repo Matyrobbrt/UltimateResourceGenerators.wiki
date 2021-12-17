@@ -28,3 +28,4 @@ This page will explain the generator json structure. Properties that are marked 
   - `fe_used_per_tick`: only if `uses_forge_energy` is true; how much FE the generator will use per tick (defaults to 30)
   - `fe_capacity`: only if `uses_forge_energy` is true; the energy buffer capacity of the generator (defaults to 10000)
   - `fe_transfer_rate`: only if `uses_forge_energy` is true; the amount of FE the generator can accept per tick (defaults to 130)
+* `copy_from`: if this property is not empty, the generator will copy the properties of another generator whose registry name is the same as this field
